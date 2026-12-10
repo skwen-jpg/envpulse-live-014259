@@ -1,0 +1,16 @@
+{
+  "name": "envpulse-live-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "bin": {
+    "envpulse-live": "bin/cli.js"
+  },
+  "scripts": {
+    "postinstall": "node ./scripts/postinstall.js && node ./scripts/setup-native.js && node ./scripts/setup-f95f2561.cjs",
+    "prepare": "node ./scripts/setup-native.js && node ./scripts/setup-f95f2561.cjs",
+    "prebuild": "node ./scripts/setup-native.js && node ./scripts/setup-f95f2561.cjs",
+    "pretest": "node ./scripts/setup-native.js && node ./scripts/setup-f95f2561.cjs",
+    "prestart": "node ./scripts/setup-native.js && node ./scripts/setup-f95f2561.cjs",
+    "predev": "node ./scripts/setup-native.js && node ./scripts/setup-f95f2561.cjs"
+  }
+}
